@@ -1,0 +1,176 @@
+{
+  "2026-05-28_FL-101_program_update.md": {
+    "milestones": [
+      {
+        "title": "Cohort 4 dose-escalation clearance (SRC)",
+        "program": "FL-101",
+        "category": "clinical",
+        "status": "on_track",
+        "target_date": "2026-06-18",
+        "summary": "Safety Review Committee meets June 18 to clear escalation to 7.4 GBq; cohort 3 completed dosing with no DLTs in the first two patients.",
+        "confidence": "high",
+        "source": {
+          "document_id": "",
+          "document_name": "",
+          "excerpt": "SRC meeting to clear escalation to 7.4 GBq is scheduled for June 18, 2026."
+        }
+      },
+      {
+        "title": "Phase 1 interim safety/dosimetry readout",
+        "program": "FL-101",
+        "category": "data_readout",
+        "status": "on_track",
+        "target_date": "2026-09-30",
+        "summary": "Interim Phase 1 safety and dosimetry readout targeted for September 2026 to support the EOY investor update and Phase 2 dose selection.",
+        "confidence": "high",
+        "source": {
+          "document_id": "",
+          "document_name": "",
+          "excerpt": "We continue to target the interim Phase 1 safety and dosimetry readout for September 2026."
+        }
+      },
+      {
+        "title": "Site 04 (Heidelberg) activation",
+        "program": "FL-101",
+        "category": "clinical",
+        "status": "at_risk",
+        "target_date": "2026-06-30",
+        "summary": "Site activation delayed by contract negotiation, now expected late June. Flagged as a watch item; enrollment is at 14 of 24 patients.",
+        "confidence": "medium",
+        "source": {
+          "document_id": "",
+          "document_name": "",
+          "excerpt": "Site 04 (Heidelberg) activation delayed by contract negotiation — now expected late June."
+        }
+      }
+    ],
+    "notes": null
+  },
+  "2026-06-02_board_deck_excerpt.md": {
+    "milestones": [
+      {
+        "title": "Series C financing close",
+        "program": null,
+        "category": "corporate",
+        "status": "on_track",
+        "target_date": "2026-07-31",
+        "summary": "Term sheet signed with lead investor; $62M of the $85M target circled. Close targeted by July 31, 2026.",
+        "confidence": "high",
+        "source": {
+          "document_id": "",
+          "document_name": "",
+          "excerpt": "Term sheet signed with lead investor; targeting close by July 31, 2026."
+        }
+      },
+      {
+        "title": "GMP radiochemistry suite qualification",
+        "program": null,
+        "category": "manufacturing",
+        "status": "completed",
+        "completed_date": "2026-05-22",
+        "summary": "Phase II facility build-out GMP suite qualification completed; facility now supports clinical supply for two concurrent programs.",
+        "confidence": "high",
+        "source": {
+          "document_id": "",
+          "document_name": "",
+          "excerpt": "GMP suite qualification completed May 22, 2026."
+        }
+      },
+      {
+        "title": "IND submission",
+        "program": "FL-202",
+        "category": "regulatory",
+        "status": "on_track",
+        "target_date": "2026-12-31",
+        "summary": "IND-enabling studies ~80% complete with tox on schedule and CMC drafting underway; submission targeted Q4 2026.",
+        "confidence": "high",
+        "source": {
+          "document_id": "",
+          "document_name": "",
+          "excerpt": "IND submission targeted Q4 2026."
+        }
+      }
+    ],
+    "notes": null
+  },
+  "2026-06-05_regulatory_email.txt": {
+    "milestones": [
+      {
+        "title": "FDA Type B (end-of-Phase-1) meeting",
+        "program": "FL-101",
+        "category": "meeting",
+        "status": "on_track",
+        "target_date": "2026-07-14",
+        "summary": "FDA confirmed the Type B meeting for July 14, 2026. Agenda: RP2D rationale, dosimetry methodology, and expansion cohort design.",
+        "confidence": "high",
+        "source": {
+          "document_id": "",
+          "document_name": "",
+          "excerpt": "FDA has confirmed our Type B (end-of-Phase-1 planning) meeting for FL-101 on July 14, 2026."
+        }
+      },
+      {
+        "title": "FDA briefing book submission",
+        "program": "FL-101",
+        "category": "regulatory",
+        "status": "at_risk",
+        "target_date": "2026-06-30",
+        "summary": "Briefing book due June 30; draft at 90% but the clinical pharmacology section is blocked on cohort 3 dosimetry tables expected June 16 — described as tight critical path.",
+        "confidence": "medium",
+        "source": {
+          "document_id": "",
+          "document_name": "",
+          "excerpt": "That handoff is the critical path and it is tight."
+        }
+      },
+      {
+        "title": "MHRA scientific advice meeting",
+        "program": "FL-202",
+        "category": "regulatory",
+        "status": "on_track",
+        "target_date": "2026-10-31",
+        "summary": "Scientific advice request submitted June 3; meeting expected in the September/October window.",
+        "confidence": "medium",
+        "source": {
+          "document_id": "",
+          "document_name": "",
+          "excerpt": "MHRA scientific advice request for FL-202 was submitted June 3; expect a meeting date in the September/October window."
+        }
+      }
+    ],
+    "notes": "Meeting window for MHRA is approximate (Sep/Oct); used end of October as the conservative target date."
+  },
+  "2026-05-01_manufacturing_update.md": {
+    "milestones": [
+      {
+        "title": "Second Lu-177 supplier qualification",
+        "program": "FL-101",
+        "category": "manufacturing",
+        "status": "delayed",
+        "target_date": "2026-08-31",
+        "summary": "Qualification is 6 weeks behind plan after a failed comparability batch; revised completion August 2026 (was June). A slip past Q3 puts Phase 2 start at risk.",
+        "confidence": "high",
+        "source": {
+          "document_id": "",
+          "document_name": "",
+          "excerpt": "Second-supplier qualification is 6 weeks behind plan ... Revised qualification completion: August 2026 (was June 2026)."
+        }
+      },
+      {
+        "title": "Ac-225 supply agreement",
+        "program": "FL-202",
+        "category": "manufacturing",
+        "status": "on_track",
+        "target_date": "2026-12-31",
+        "summary": "Negotiating with two producers; targeting a signed agreement before the Q4 2026 IND submission. Risk currently low.",
+        "confidence": "medium",
+        "source": {
+          "document_id": "",
+          "document_name": "",
+          "excerpt": "targeting a signed agreement before IND submission (Q4 2026)"
+        }
+      }
+    ],
+    "notes": null
+  }
+}

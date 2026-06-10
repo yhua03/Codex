@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ d.company.name }} — Portfolio Brief</title>
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; background: #f4f1ea; color: #2b2926;
+         margin: 0; padding: 24px; }
+  .wrap { max-width: 720px; margin: 0 auto; background: #fffdf8; border: 1px solid #e2dccd;
+          border-radius: 8px; padding: 32px 40px; }
+  h1 { font-size: 22px; margin: 0 0 2px; }
+  .meta { color: #8a8273; font-size: 13px; margin-bottom: 24px; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: #9a4a2e;
+       border-bottom: 1px solid #e2dccd; padding-bottom: 6px; margin-top: 28px; }
+  .item { margin: 14px 0; }
+  .title { font-weight: bold; font-size: 15px; }
+  .prog { display: inline-block; font-family: Menlo, Consolas, monospace; font-size: 11px;
+          background: #ece6d8; border-radius: 3px; padding: 1px 6px; margin-right: 6px; }
+  .status { display: inline-block; font-size: 11px; border-radius: 3px; padding: 1px 6px;
+            margin-left: 6px; color: #fff; vertical-align: 1px; }
+  .status.on_track { background: #4a7c59; }
+  .status.completed { background: #5b7fa6; }
+  .status.at_risk { background: #c2802a; }
+  .status.delayed { background: #a63d2f; }
+  .status.unknown { background: #8a8273; }
+  .date { color: #6c6457; font-size: 13px; }
+  .summary { margin: 4px 0 2px; font-size: 14px; line-height: 1.45; }
+  .source { color: #8a8273; font-size: 12px; font-style: italic; }
+  .stale { color: #a63d2f; font-weight: bold; font-style: normal; }
+  .notes { background: #f4efe3; border-left: 3px solid #c2802a; padding: 10px 14px;
+           font-size: 13px; margin-top: 24px; }
+  .empty { color: #8a8273; font-style: italic; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>{{ d.company.name }} — Portfolio Brief</h1>
+  <div class="meta">Generated {{ d.generated_at.strftime('%B %d, %Y %H:%M UTC') }}
+    · Gordian Ventures portfolio intelligence</div>
+
+  {% macro milestone(m) %}
+  <div class="item">
+    <div>
+      {% if m.program %}<span class="prog">{{ m.program }}</span>{% endif %}
+      <span class="title">{{ m.title }}</span>
+      <span class="status {{ m.status.value }}">{{ m.status.value.replace('_', ' ') }}</span>
+      {% if m.target_date %}<span class="date"> · target {{ m.target_date.strftime('%b %d, %Y') }}</span>{% endif %}
+      {% if m.completed_date %}<span class="date"> · completed {{ m.completed_date.strftime('%b %d, %Y') }}</span>{% endif %}
+    </div>
+    <div class="summary">{{ m.summary }}</div>
+    {% if m.source %}
+    {% set age = m | source_age_days %}
+    <div class="source">Source: {{ m.source.document_name }}
+      {% if m.source.last_modified %}(updated {{ m.source.last_modified.strftime('%b %d, %Y') }}){% endif %}
+      {% if age is not none and age > d.stale_after_days %}<span class="stale"> ⚠ {{ age }} days old</span>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+  {% endmacro %}
+
+  <h2>Needs attention</h2>
+  {% for m in d.needs_attention %}{{ milestone(m) }}{% else %}<div class="empty">Nothing flagged at-risk or delayed.</div>{% endfor %}
+
+  <h2>Upcoming — next {{ d.horizon_days }} days</h2>
+  {% for m in d.upcoming %}{{ milestone(m) }}{% else %}<div class="empty">No dated milestones in this window.</div>{% endfor %}
+
+  <h2>Recently completed</h2>
+  {% for m in d.recently_completed %}{{ milestone(m) }}{% else %}<div class="empty">None in the recent window.</div>{% endfor %}
+
+  <h2>Full picture by program</h2>
+  {% for program, items in d.by_program.items() %}
+    <h3>{{ program }}</h3>
+    {% for m in items %}{{ milestone(m) }}{% endfor %}
+  {% endfor %}
+
+  {% if d.notes %}
+  <div class="notes">
+    <strong>Extraction notes</strong>
+    <ul>{% for n in d.notes %}<li>{{ n }}</li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+</div>
+</body>
+</html>

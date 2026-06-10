@@ -1,0 +1,25 @@
+[SYNTHETIC SAMPLE DATA — generated for pipeline development. Not real company information.]
+
+From: VP Regulatory Affairs
+To: Leadership team
+Date: Fri, 5 Jun 2026 14:12:00 +0100
+Subject: FDA Type B meeting confirmed — July 14
+
+Team,
+
+FDA has confirmed our Type B (end-of-Phase-1 planning) meeting for FL-101 on
+July 14, 2026, 10:00 ET, video format. Briefing book is due June 30 — the
+regulatory team has the draft at 90%; clinical pharmacology section still
+needs the cohort 3 dosimetry tables, which we expect from the imaging core
+lab by June 16. That handoff is the critical path and it is tight.
+
+Proposed agenda topics:
+  1. Phase 2 dose selection rationale (RP2D)
+  2. Dosimetry methodology acceptance
+  3. Expansion cohort design in taxane-naive mCRPC
+
+Separately: MHRA scientific advice request for FL-202 was submitted June 3;
+expect a meeting date in the September/October window.
+
+Best,
+R.
