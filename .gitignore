@@ -1,0 +1,53 @@
+# --- Raw / sensitive genomic data: NEVER commit these ---
+# These files are large and irreversibly identifying. Keep them encrypted,
+# off-repo. Store derived, de-identified notes in tracking/ and reports/ instead.
+
+# Sequence & alignment files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.cram
+*.crai
+*.sam
+
+# Variant call files
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.gvcf
+*.gvcf.gz
+*.bcf
+
+# Reference & index files
+*.fa
+*.fasta
+*.fa.gz
+*.fasta.gz
+*.fai
+*.dict
+*.2bit
+
+# Raw genotype/array exports (23andMe / AncestryDNA / etc.)
+*.txt.gz
+genome_*.txt
+*raw_data*.txt
+
+# Everything dropped in the local data directory (except its README)
+data/*
+!data/README.md
+
+# Common archive formats that may wrap genomic exports
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

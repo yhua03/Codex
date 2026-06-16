@@ -1,0 +1,3 @@
+id,gene,variant_hgvs_or_rsid,genotype,build,current_classification,reason_parked,date_added,revisit_by,status,history_notes
+ex1,BRCA2,EXAMPLE-replace-me,het,GRCh38,VUS,Uncertain significance; insufficient evidence to act,YYYY-MM-DD,YYYY-MM-DD,Watch,Example row - not a real finding
+ex2,CYP2C19,*17 EXAMPLE,het,GRCh38,PGx no current Rx,Only matters if a relevant drug is prescribed,YYYY-MM-DD,on-Rx-change,Watch,Example row - not a real finding
